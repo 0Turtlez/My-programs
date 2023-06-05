@@ -1,0 +1,32 @@
+String[] food = new string[256];
+String response = "";
+int Total = 0;
+bool moreResponses = true;
+
+//String[] food = { "Pizza", "Curry", "Burgers", "Egg Sandwhich", "Peanut Butter Jelly" };
+while (moreResponses)
+{
+    response = "";
+
+    if (Total > 0) Console.WriteLine("Add More? Type \"DONE\" to finish");
+    else Console.WriteLine("Type to add to array");
+    response = Console.ReadLine();
+    switch (response)
+    {
+        case "DONE":
+            moreResponses = false;
+            break;
+        case "":
+            Console.WriteLine("INVALID RESPONSE");
+            break;
+        default:
+            food[Total] = response;
+            Total++;
+            break;
+    }
+}
+
+for (int i = 0; i < food.Length; i++)
+{
+    Console.WriteLine(food[i]);
+}
