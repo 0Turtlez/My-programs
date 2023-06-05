@@ -1,0 +1,55 @@
+int inventoryStatus = 0;
+Console.WriteLine("use wasd to move");
+
+while (true)
+{
+    switch (Console.ReadLine())
+    {
+        case "a":
+            Left();
+            break;
+
+        case "d":
+            Right();
+            break;
+        case "w":
+            Up();
+            break;
+        case "s":
+            Down();
+            break;
+        case "e":
+            switch (inventoryStatus)
+            {
+                case 0:
+                    Console.WriteLine("You opened your Inventory");
+                    inventoryStatus = 1;
+                    break;
+
+                case 1:
+                    Console.WriteLine("You closed your Inventory");
+                    inventoryStatus = 0;
+                    break;
+            }
+            break;
+        default:
+            Console.WriteLine("NOT A VALID INPUT");
+            break;
+    }
+}
+    static void Left()
+    {
+        Console.WriteLine("You moved left");
+    }
+    static void Right()
+    {
+        Console.WriteLine("You moved right");
+    }
+    static void Up()
+    {
+        Console.WriteLine("You moved up");
+    }
+    static void Down()
+    {
+        Console.WriteLine("You moved down");
+    }
