@@ -1,0 +1,19 @@
+double x;
+double y;
+double z;
+double result;
+Console.WriteLine("Enter in Number 1");
+x = Convert.ToDouble(Console.ReadLine());
+Console.WriteLine("Enter in Number 2");
+y = Convert.ToDouble(Console.ReadLine());
+Console.WriteLine("Enter in Number 2");
+z = Convert.ToDouble(Console.ReadLine());
+
+result = Multipy(x, y, z);
+
+    Console.WriteLine(result);
+
+static double Multipy(double x, double y)
+{
+    return x * y;
+}
