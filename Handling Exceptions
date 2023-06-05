@@ -1,0 +1,23 @@
+int x;
+int y;
+int results;
+try
+{
+    Console.Write("Enter Number 1: ");
+    x = Convert.ToInt32(Console.ReadLine());
+
+    Console.Write("\nEnter Number 2: ");
+    y = Convert.ToInt32(Console.ReadLine());
+
+    results = x / y;
+
+    Console.WriteLine($"\n{x} + {y} = {results}");
+}
+catch (Exception e)
+{
+    Console.WriteLine($"{e.Message}");
+}
+finally
+{
+    Console.WriteLine("This is akward");
+}
