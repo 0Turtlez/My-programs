@@ -1,0 +1,6 @@
+String firstName = "Zach";
+String lastName = "Davis";
+int age = 19;
+
+Console.WriteLine($"Hello {firstName} {lastName}.");
+Console.WriteLine($"You are {age} years old");
